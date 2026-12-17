@@ -51,8 +51,7 @@ sajax/
 │       ├── introduction_rv.ipynb
 │       ├── comparison.ipynb
 │       ├── inference_lc.ipynb
-│       ├── inference_rv.ipynb
-│       └── inference_combined.ipynb
+│       └── inference_rv.ipynb
 ├── tests/
 │   ├── test_core.py
 │   └── test_planet.py
